@@ -1,1 +1,1 @@
-import {createContext} from 'https://esm.sh/react@18.3.1';export default createContext(null);
+import {createContext} from 'react';export default createContext(null);

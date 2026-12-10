@@ -1,0 +1,1 @@
+import React from 'https://esm.sh/react@18.3.1';import htm from 'https://esm.sh/htm@3.1.1';export const html=htm.bind(React.createElement);export const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(n/100);export const link=(path)=>'#'+path;
